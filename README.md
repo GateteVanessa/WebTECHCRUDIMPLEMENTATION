@@ -53,7 +53,7 @@ This endpoint is used to add a new product to the database.
 
 **Screenshot**
 
-![Create Product](../../Screenshots/Posted%20values.png)
+![Create Product](Screenshots/Posted%20values.png)
 
 ---
 
@@ -71,7 +71,7 @@ It returns a list of products in JSON format.
 
 **Screenshot**
 
-![Get All Products](../../Screenshots/Getallproducts.png)
+![Get All Products](Screenshots/Getallproducts.png)
 
 ---
 
@@ -90,7 +90,7 @@ This endpoint retrieves a single product using its ID.
 
 **Screenshot**
 
-![Get Product By ID](../../Screenshots/GetproductbyId.png)
+![Get Product By ID](Screenshots/GetproductbyId.png)
 
 ---
 
@@ -113,7 +113,7 @@ This endpoint updates an existing product.
 
 **Screenshot**
 
-![Update Product](../../Screenshots/updated%20object.png)
+![Update Product](Screenshots/updated%20object.png)
 
 ---
 
@@ -132,7 +132,7 @@ This endpoint deletes a product from the database.
 
 **Screenshot**
 
-![Delete Product](../../Screenshots/Deletedproduct.png)
+![Delete Product](Screenshots/Deletedproduct.png)
 
 ---
 
