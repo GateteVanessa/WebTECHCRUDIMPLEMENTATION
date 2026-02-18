@@ -11,7 +11,7 @@ This project implements a complete CRUD (Create, Read, Update, Delete) REST API 
 
 The system allows:
 
-- Adding a new product
+- Adding a new productS
 - Viewing all products
 - Viewing a product by ID
 - Updating a product
